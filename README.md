@@ -1,5 +1,3 @@
-# sales-performance-business-intelligence
-End-to-end Sales Performance and Business Intelligence project using SQL Server and Power BI.
 # Sales Performance & Business Intelligence
 
 An end-to-end Business Intelligence portfolio project developed using **SQL Server** and **Power BI** to analyze sales performance, product trends, customer behavior, employee performance, and shipping operations.
