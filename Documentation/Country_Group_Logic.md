@@ -2,48 +2,62 @@
 
 ## Overview
 
-An additional table named `Country Group` was created in Power BI to simplify country-level sales analysis and improve report readability.
+The `Country Group` table is an additional table created in the Power BI data model to simplify country-level analysis and improve report readability.
+
+It groups countries based on their assigned ranking.
+
+## Grouping Rules
 
 The table contains three columns:
 
 - `Country`: Country name.
-- `Country Rank`: Country ranking based on sales.
-- `Country Group`: Final display group assigned to each country.
+- `Country Rank`: Assigned ranking of the country.
+- `Country Group`: Final grouping used in report visuals.
 
-## Grouping Method
+The grouping logic is:
 
-Countries were ranked based on sales performance.
+- Countries ranked from 1 to 18 retain their individual country names as their group.
+- Countries ranked below 18 are assigned to the `Others` group.
 
-- The top 18 countries retain their individual names.
-- Countries ranked below the top 18 are grouped under `Others`.
+## Country Group Mapping
 
-This approach reduces the number of categories displayed in country-level visuals while preserving the information about the remaining countries.
-
-## Country Groups
-
-| Country Group | Countries |
-|---|---|
-| Individual Groups |USA, Germany, Austria, Brazil, France, UK, Venezuela, Sweden, Canada, Ireland, Belgium, Switzerland, Denmark, Mexico, Finland, Spain, Italy, Portugal.|
-| Others | Argentina, Norway, Poland |
-
-## Tooltip Details
-
-A DAX measure named `Others Countries` was created to display the names of countries included in the `Others` group.
-
-The country names are separated by line breaks using `UNICHAR(10)`, allowing them to be displayed clearly in a report tooltip.
+| Country | Rank | Country Group |
+|---|---:|---|
+| USA | 1 | USA |
+| Germany | 2 | Germany |
+| Austria | 3 | Austria |
+| Brazil | 4 | Brazil |
+| France | 5 | France |
+| UK | 6 | UK |
+| Venezuela | 7 | Venezuela |
+| Sweden | 8 | Sweden |
+| Canada | 9 | Canada |
+| Ireland | 10 | Ireland |
+| Belgium | 11 | Belgium |
+| Denmark | 12 | Denmark |
+| Switzerland | 13 | Switzerland |
+| Mexico | 14 | Mexico |
+| Finland | 15 | Finland |
+| Spain | 16 | Spain |
+| Italy | 17 | Italy |
+| Portugal | 18 | Portugal |
+| Argentina | 19 | Others |
+| Norway | 20 | Others |
+| Poland | 21 | Others |
 
 ## Purpose
 
-The main objectives of this approach are:
+This grouping approach reduces the number of individual country categories displayed in report visuals.
 
-- Reduce visual clutter in country-level charts.
-- Highlight the leading countries individually.
-- Keep lower-ranked countries represented in the report.
-- Provide additional country details through tooltips.
+It helps users focus on the main countries while keeping the remaining countries available under a single `Others` category.
 
-## Implementation
+## Additional Measure
 
-**Tool:** Power BI Desktop  
-**Table:** `Country Group`  
-**Related Measure:** `Others Countries`
+The `Others Countries` measure returns the names of countries assigned to the `Others` group.
+
+It uses line breaks to display the country names separately, making it suitable for tooltip information.
+
+## Important Note
+
+The documentation describes the current country-to-group mapping in the Power BI model. It does not claim that country rankings or group assignments are automatically recalculated when the underlying sales data is refreshed.
 
