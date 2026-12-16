@@ -13,13 +13,13 @@ The measures are organized into six categories: Sales KPIs, Product Analysis, Cu
 | Measure | Description |
 |---|---|
 | Total Sales | Calculates total net sales. |
-| Gross Sales | Calculates sales before discounts. |
+| Net Sales | Calculates sales before discounts. |
 | Total Discount | Calculates the total discount amount. |
 | Total Orders | Counts distinct orders. |
 | Total Quantity | Calculates the total quantity of products sold. |
 | Total Customers | Counts distinct customers. |
 | Average Order Value | Calculates average sales value per order. |
-| Discount Rate | Calculates discounts as a percentage of gross sales. |
+| Discount Rate | Calculates discounts as a percentage of Net sales. |
 | Products Sold | Counts distinct products sold. |
 | Net Sales | Calculates net sales after discounts. |
 | Orders Count | Counts distinct orders. |
@@ -31,9 +31,9 @@ The measures are organized into six categories: Sales KPIs, Product Analysis, Cu
 Total Sales = SUM(FactSale[NetSales])
 ```
 
-**Gross Sales**
+**Net Sales**
 ```dax
-Gross Sales = SUM(FactSale[GrossSales])
+Net Sales = SUM(FactSale[NetSales])
 ```
 
 **Total Discount**
@@ -63,7 +63,7 @@ Average Order Value = DIVIDE([Total Sales], [Total Orders])
 
 **Discount Rate**
 ```dax
-Discount Rate = DIVIDE([Total Discount], [Gross Sales])
+Discount Rate = DIVIDE([Total Discount], [Net Sales])
 ```
 
 **Products Sold**
@@ -71,10 +71,6 @@ Discount Rate = DIVIDE([Total Discount], [Gross Sales])
 Products Sold = DISTINCTCOUNT(FactSale[ProductKey])
 ```
 
-**Net Sales**
-```dax
-Net Sales = SUM(FactSale[NetSales])
-```
 
 **Orders Count**
 ```dax
