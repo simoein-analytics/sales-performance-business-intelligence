@@ -129,7 +129,21 @@ sales-performance-business-intelligence/
 - Data visualization and report design.
 - Technical documentation using Markdown and GitHub.
 
-## 10. Data Source & Project Context
+## 10. Dashboard Preview
+
+### 1. Sales Overview
+![Sales Overview](Screenshots/01-Sales-Overview.png)
+
+### 2. Product Analysis
+![Product Analysis](Screenshots/02-Product-%20Analysis.png)
+
+### 3. Customer Analysis
+![Customer Analysis](Screenshots/03-Customer-%20Analysis.png)
+
+### 4. Operations & Employee Analysis
+![Operations & Employee Analysis](Screenshots/04-Operations-And-Employee-Analysis.png)
+
+## 11. Data Source & Project Context
 
 This is an educational portfolio project based on the TSQL2012 sample database and training materials provided by my instructor.
 
