@@ -128,6 +128,17 @@ Sales-Performance-Business-Intelligence/
 - **Power BI:** Contains the interactive Power BI report and its template.
 - **SQL:** Contains the SQL Server script for creating and populating the project's Star Schema.
 - **Screenshots:** Contains visual previews of the four Power BI report pages.
+
+## How to Open the Power BI Project
+
+This repository includes two Power BI files:
+
+- **PBIX (.pbix):** The main Power BI report file. Open this file using Power BI Desktop to explore the report pages, visuals, and interactive features.
+- **PBIT (.pbit):** The Power BI report template. It contains the report structure and design and can be used as a starting point for creating another report.
+
+**Recommended file:** Open `Sales Performance & Business Intelligence.pbix` to view and explore the completed project.
+
+
 ## 9. Skills Demonstrated
 
 - SQL querying and database analysis.
