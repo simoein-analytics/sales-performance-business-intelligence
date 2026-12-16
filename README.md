@@ -94,7 +94,6 @@ The following figures were obtained and validated from the project dataset:
 | FactSale Rows | 2,155 |
 | Unique Products | 77 |
 | Unique Customers | 89 |
-| Gross Sales | 1,354,458.59 |
 | Total Discounts | 88,665.55 |
 | Net Sales | 1,265,793.04 |
 
