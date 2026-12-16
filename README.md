@@ -98,10 +98,14 @@ The following figures were obtained and validated from the project dataset:
 | Total Discounts | 88,665.55 |
 | Net Sales | 1,265,793.04 |
 
-## 8. Repository Structure
+#### 8. Repository Structure
 
 ```text
 sales-performance-business-intelligence/
+│
+├── Documentation/
+│   ├── DAX_Measures.md
+│   └── Country_Group_Logic.md
 │
 ├── Power BI/
 │   └── Power BI report files
@@ -111,10 +115,6 @@ sales-performance-business-intelligence/
 │
 ├── Screenshots/
 │   └── Dashboard screenshots
-│
-├── Documentation/
-│   ├── DAX_Measures.md
-│   └── Country_Group_Logic.md
 │
 └── README.md
 ```
