@@ -97,27 +97,37 @@ The following figures were obtained and validated from the project dataset:
 | Total Discounts | 88,665.55 |
 | Net Sales | 1,265,793.04 |
 
-#### 8. Repository Structure
+## Repository Structure
 
 ```text
-sales-performance-business-intelligence/
+Sales-Performance-Business-Intelligence/
 │
 ├── Documentation/
-│   ├── DAX_Measures.md
-│   └── Country_Group_Logic.md
+│   ├── Country_Group_Logic.md
+│   └── DAX_Measures.md
 │
 ├── Power BI/
-│   └── Power BI report files
+│   ├── Sales Performance & Business Intelligence.pbix
+│   └── Sales Performance & Business Intelligence.pbit
 │
 ├── SQL/
-│   └── SQL scripts
+│   └── 01_Create_and_Load_StarSchema.sql
 │
 ├── Screenshots/
-│   └── Dashboard screenshots
+│   ├── 01-Sales-Overview.png
+│   ├── 02-Product- Analysis.png
+│   ├── 03-Customer- Analysis.png
+│   └── 04-Operations-And-Employee-Analysis.png
 │
 └── README.md
 ```
 
+### Folder Description
+
+- **Documentation:** Technical documentation for DAX measures and country grouping logic.
+- **Power BI:** Contains the interactive Power BI report and its template.
+- **SQL:** Contains the SQL Server script for creating and populating the project's Star Schema.
+- **Screenshots:** Contains visual previews of the four Power BI report pages.
 ## 9. Skills Demonstrated
 
 - SQL querying and database analysis.
