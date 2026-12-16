@@ -57,7 +57,7 @@ Evaluates sales representative performance and shipping operations through emplo
 
 ## 5. Key DAX Measures
 
-The project includes 28 analytical DAX measures covering:
+The project includes 28 implemented DAX measures covering:
 
 - Sales KPIs and financial performance.
 - Average Order Value and Discount Rate.
