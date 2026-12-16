@@ -2,77 +2,76 @@
 End-to-end Sales Performance and Business Intelligence project using SQL Server and Power BI.
 # Sales Performance & Business Intelligence
 
-An end-to-end Business Intelligence project built with **SQL Server** and **Power BI** to analyze sales performance across products, customers, employees, and shipping operations.
+An end-to-end Business Intelligence portfolio project developed using **SQL Server** and **Power BI**, focused on analyzing sales performance, customer behavior, product performance, and operational activities.
 
 ## Project Overview
 
-This project transforms sales data into an interactive Power BI report designed to help business stakeholders understand sales performance and explore key business metrics.
+This project demonstrates how relational sales data can be transformed into an analytical data model and presented through interactive Power BI dashboards.
 
-The project includes SQL-based data preparation, a star-schema data model, and a four-page interactive Power BI dashboard.
+The project started with the **TSQL2012 sample database** and training materials provided during a Power BI training course. I extended and developed the project by organizing SQL scripts, building a star-schema analytical model, creating DAX measures, and designing a four-page interactive Power BI report.
 
 ## Tools & Technologies
 
-- **SQL Server** – Database management, SQL queries, and data preparation
-- **Power BI Desktop** – Data modeling, DAX measures, and interactive visualizations
-- **DAX** – Business metrics and analytical calculations
+- **SQL Server:** Database querying, data preparation, and validation.
+- **Power BI Desktop:** Data modeling and interactive report development.
+- **DAX:** KPI calculations and analytical measures.
+- **GitHub:** Project version control and documentation.
 
 ## Data Model
 
-The project uses a star-schema model with a central fact table connected to dimension tables.
+The analytical model follows a **Star Schema** structure.
 
-**Fact Table:**
-- FactSale
+### Fact Table
+- `FactSale` – Contains sales transaction details at the order-line level.
 
-**Dimension Tables:**
-- DimDate
-- DimCustomer
-- DimProduct
-- DimEmployee
-- DimShipper
+### Dimension Tables
+- `DimDate`
+- `DimCustomer`
+- `DimProduct`
+- `DimEmployee`
+- `DimShipper`
 
-The FactSale table contains sales transaction details at the order-line level.
+The fact and dimension tables are connected to support sales analysis across different business perspectives.
 
 ## Dashboard Pages
 
-### 1. Sales Overview
-Provides a high-level view of overall sales performance and key business metrics.
+The Power BI report consists of four analytical pages:
 
-![Sales Overview](Screenshots/Executive_Overview.png)
+### 1. Sales Overview
+Provides a high-level view of sales performance and key business KPIs.
 
 ### 2. Product Analysis
-Explores product performance and sales distribution across products and categories.
-
-![Product Analysis](Screenshots/Product_Analysis.png)
+Explores product performance, sales contribution, and product-level trends.
 
 ### 3. Customer Analysis
-Examines customer purchasing behavior, sales contribution, and customer segmentation.
-
-![Customer Analysis](Screenshots/Customer_Analysis.png)
+Examines customer purchasing behavior, sales contribution, and repeat purchasing patterns.
 
 ### 4. Operations & Employee Analysis
-Analyzes employee sales performance and shipping operations.
+Evaluates employee sales performance and shipping operations.
 
-![Operations & Employee Analysis](Screenshots/Operations_Employee_Analysis.png)
+## Key DAX Measures
 
-## Project Structure
+The project includes measures for:
 
-```text
-sales-performance-business-intelligence/
-│
-├── Power BI/
-│   └── Sales_Performance.pbix
-│
-├── SQL/
-│   └── 01_Create_and_Load_StarSchema.sql
-│
-├── Screenshots/
-│   ├── Executive_Overview.png
-│   ├── Product_Analysis.png
-│   ├── Customer_Analysis.png
-│   └── Operations_Employee_Analysis.png
-│
-└── README.md
-```
+- Sales KPIs and financial performance.
+- Average Order Value and Discount Rate.
+- Product sales ranking and cumulative sales percentage.
+- Customer ranking, repeat customers, and repeat purchase rate.
+- Employee performance and sales per representative.
+- Top-performing shipper.
+- Country grouping and tooltip details.
+
+Detailed formulas and explanations are available in the [DAX Measures Documentation](Documentation/DAX_Measures.md).
+
+## Additional Country Grouping
+
+An additional Power BI table named `Country Group` was created to improve the readability of country-level visualizations.
+
+The top 18 countries are displayed individually, while the remaining countries are grouped under `Others`.
+
+A dedicated DAX measure displays the names of countries in the `Others` group through report tooltips.
+
+See [Country Group Logic](Documentation/Country_Group_Logic.md) for details.
 
 ## Key Data Metrics
 
@@ -86,18 +85,45 @@ sales-performance-business-intelligence/
 | Total Discounts | 88,665.55 |
 | Net Sales | 1,265,793.04 |
 
-## Project Objectives
+## Repository Structure
 
-- Build a structured sales data model.
-- Analyze sales performance using SQL and Power BI.
-- Identify product and customer performance patterns.
-- Evaluate employee and shipping operations.
-- Present business metrics through interactive dashboards.
+```text
+sales-performance-business-intelligence/
+│
+├── Power BI/
+│   └── Power BI report files
+│
+├── SQL/
+│   └── SQL scripts
+│
+├── Screenshots/
+│   └── Dashboard screenshots
+│
+├── Documentation/
+│   ├── DAX_Measures.md
+│   └── Country_Group_Logic.md
+│
+└── README.md
+```
 
-## Notes
+## Project Objectives & Skills Demonstrated
 
-This is an educational portfolio project based on the TSQL2012 sample database. The results are intended for analytical demonstration and should not be interpreted as actual business performance.
+- Working with relational databases using SQL Server.
+- Preparing and validating analytical data.
+- Designing a Star Schema data model.
+- Creating DAX measures for business KPIs.
+- Analyzing sales, products, customers, employees, and shipping operations.
+- Designing interactive Power BI dashboards.
+- Documenting and organizing a BI project using GitHub.
+
+## Data Source & Project Context
+
+This is an educational portfolio project based on the TSQL2012 sample database and training materials provided by my instructor.
+
+The analytical model, SQL development, DAX calculations, additional country grouping, and dashboard development were extended as part of my project work, with AI-assisted guidance.
+
+The figures presented are sample-dataset results and should not be interpreted as actual business performance.
 
 ## Author
 
-Created as a Data Analytics and Business Intelligence portfolio project.
+Created as part of my Data Analytics and Business Intelligence learning and portfolio development.
